@@ -2,6 +2,17 @@
 
 All notable changes to **SoundCast — Free Multi-Phone PC Audio Broadcaster & Wi-Fi Multimedia Relay** are documented here.
 
+## [v1.3.0] — 2026-12-31
+### Added
+- **Built-in `Silent Laptop Tip` button** explaining how to keep physical laptop speakers 100% silent using a virtual output (**VB-Cable** / software speaker) while phones play at full volume.
+### Refactored (Clean Modular Architecture)
+- Split the 1,046-line `server.py` into small, focused, maintainable modules:
+  - `models.py` (~95 lines) — data models, presets, PIN/LAN/PCM helpers
+  - `udp_handler.py` (~180 lines) — UDP audio control & discovery
+  - `ws_handlers.py` (~170 lines) — HTTP routes & ordered WebSocket fan-out
+  - `windows_mute.py` (~95 lines) — Windows physical speaker mute helper
+  - `server.py` (~380 lines) — thin, readable orchestrator
+
 ## [v1.2.1] — 2026-12-31
 ### Fixed (Critical Smoothness Hotfix)
 - **Fixed lag/stuttering in both Normal & Call modes!** Replaced the packet-dropping `ws_sending` guard with a **dedicated per-client ordered `asyncio.Queue(maxsize=40)` writer task** — **0% dropped audio frames** during normal Wi-Fi bursts while still isolating slow clients!
