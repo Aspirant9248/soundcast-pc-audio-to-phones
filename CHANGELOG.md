@@ -2,6 +2,19 @@
 
 All notable changes to **SoundCast — Free Multi-Phone PC Audio Broadcaster & Wi-Fi Multimedia Relay** are documented here.
 
+## [v2.0.0] — 2026-12-31
+### Clean Focused Release
+- **Removed** the experimental Secondary Call / Mic Mix feature to keep SoundCast **100% focused, lag-free, and rock-solid** for streaming PC audio to up to **128 phones** over Wi-Fi.
+- Simplified audio device labels cleanly (`Default Speaker` / `System Audio`).
+- Kept all proven features: native Windows desktop app, random 4-digit PIN + Eye icon, ordered per-client WebSocket queue, zero-disconnect silence keepalive (`1.5s`), **Test Tone**, **Copy Invite**, **Open in Browser & Mac / Linux**, and **Developed by Prabhat Ranjan**.
+
+## [v1.3.1] — 2026-12-31
+### Removed & Improved
+- **Removed** unused `windows_mute.py` (which caused harmless `comtypes` GC warnings and couldn't bypass Realtek's hardware loopback mute) and removed the clutter popup button from the top bar.
+- **Added one-click `Test Tone` / `Stop Tone` toggle** in the top bar so you can instantly verify audio on all connected phones and jump right back to your previous real speaker!
+- **Added one-click `Copy Invite` button** under the QR code (copies ready-to-share Wi-Fi URL + current 4-digit PIN).
+- **Added live `Dual Mix` badge** on the Master Output Bus whenever Secondary Call / Mic mixing is active.
+
 ## [v1.3.0] — 2026-12-31
 ### Added
 - **Built-in `Silent Laptop Tip` button** explaining how to keep physical laptop speakers 100% silent using a virtual output (**VB-Cable** / software speaker) while phones play at full volume.
