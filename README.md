@@ -2,7 +2,7 @@
 
 > **Share Windows PC / laptop sound with multiple phones over Wi-Fi in real time.**  
 > A **100% free, open-source, zero-ads AudioRelay alternative** — turn Android phones, iPhones, and tablets into wireless speakers or personal headphones.  
-> **Version:** `v1.2.0` • **License:** MIT • **Developed by [Prabhat Ranjan](https://github.com/Aspirant9248)**
+> **Version:** `v1.2.1` • **License:** MIT • **Developed by [Prabhat Ranjan](https://github.com/Aspirant9248)**
 
 ![SoundCast Multimedia Audio Relay Banner](feature-graphic-1024x500.png)
 
@@ -13,7 +13,7 @@
 Always grabs the newest version from the GitHub **Releases → Assets** section:
 
 - **Windows Desktop App (Standalone, No Install Needed):**  
-  **[Download `SoundCastStudio.exe` (Latest v1.2.0)](https://github.com/Aspirant9248/soundcast-pc-audio-to-phones/releases/latest/download/SoundCastStudio.exe)**
+  **[Download `SoundCastStudio.exe` (Latest v1.2.1)](https://github.com/Aspirant9248/soundcast-pc-audio-to-phones/releases/latest/download/SoundCastStudio.exe)**
 - **All Versions & Release Notes:**  
   **[Browse All Releases →](https://github.com/Aspirant9248/soundcast-pc-audio-to-phones/releases)**
 

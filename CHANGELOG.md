@@ -2,6 +2,12 @@
 
 All notable changes to **SoundCast — Free Multi-Phone PC Audio Broadcaster & Wi-Fi Multimedia Relay** are documented here.
 
+## [v1.2.1] — 2026-12-31
+### Fixed (Critical Smoothness Hotfix)
+- **Fixed lag/stuttering in both Normal & Call modes!** Replaced the packet-dropping `ws_sending` guard with a **dedicated per-client ordered `asyncio.Queue(maxsize=40)` writer task** — **0% dropped audio frames** during normal Wi-Fi bursts while still isolating slow clients!
+- **Fixed mid-song chopping:** Raised silence keepalive threshold from `0.12s` → **`1.5s`** so silent keepalive frames only send when a song has *actually* ended or paused.
+- **Smoother phone playback:** Restored generous Wi-Fi burst headroom (`+280ms` upper drift limit instead of `+55ms`), bumped default browser delay to `80ms`, and smoothed chunk sizes (`10ms` / `20ms` / `30ms`) plus `80ms` secondary mixer headroom.
+
 ## [v1.2.0] — 2026-12-30
 ### Fixed
 - **Zero-Disconnect Silence Keepalive:** When a song ends, YouTube pauses, or Windows WASAPI loopback goes idle, SoundCast now sends lightweight silent PCM frames automatically and raises the UDP idle timeout from `12s` → `30s`, so connected phones stay **live and ready** for the next song with zero disconnects!
