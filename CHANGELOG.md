@@ -2,6 +2,14 @@
 
 All notable changes to **SoundCast — Free Multi-Phone PC Audio Broadcaster & Wi-Fi Multimedia Relay** are documented here.
 
+## [v1.2.0] — 2026-12-30
+### Fixed
+- **Zero-Disconnect Silence Keepalive:** When a song ends, YouTube pauses, or Windows WASAPI loopback goes idle, SoundCast now sends lightweight silent PCM frames automatically and raises the UDP idle timeout from `12s` → `30s`, so connected phones stay **live and ready** for the next song with zero disconnects!
+- **Dual Call + Media Mixing Fix:** `SecondaryAudioMixer` now blends **both primary media (YouTube/Spotify) and secondary call audio (WhatsApp/Zoom/Teams)** simultaneously without ever blocking, muting, or falling back to a test chime over your music.
+- **Lower, Rock-Steady Buffer:** Cut secondary mixer FIFO cap from `250ms` down to **`40ms`** (auto-trimmed to `20ms` on drift) and tightened the phone receiver drift catcher from `+140ms` down to **`+55ms`**.
+### Added
+- **Open in Browser & Mac / Linux Section:** Clickable links inside **QR Connect** to launch the host console or receiver player directly in any browser, plus cross-platform Mac/Linux setup instructions (**BlackHole 2ch** tip for macOS system audio).
+
 ## [v1.1.0] — 2026-12-30
 ### Added
 - **Expanded capacity to 64 / 128 simultaneous phones** (default `128`, live selector `32` / `64` / `128` inside Audio Routing) with **volume-bucket packet caching** for low-CPU high-density fan-out.

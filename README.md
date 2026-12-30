@@ -2,7 +2,7 @@
 
 > **Share Windows PC / laptop sound with multiple phones over Wi-Fi in real time.**  
 > A **100% free, open-source, zero-ads AudioRelay alternative** — turn Android phones, iPhones, and tablets into wireless speakers or personal headphones.  
-> **Version:** `v1.1.0` • **License:** MIT • **Developed by [Prabhat Ranjan](https://github.com/Aspirant9248)**
+> **Version:** `v1.2.0` • **License:** MIT • **Developed by [Prabhat Ranjan](https://github.com/Aspirant9248)**
 
 ![SoundCast Multimedia Audio Relay Banner](feature-graphic-1024x500.png)
 
@@ -13,9 +13,20 @@
 Always grabs the newest version from the GitHub **Releases → Assets** section:
 
 - **Windows Desktop App (Standalone, No Install Needed):**  
-  **[Download `SoundCastStudio.exe` (Latest v1.1.0)](https://github.com/Aspirant9248/soundcast-pc-audio-to-phones/releases/latest/download/SoundCastStudio.exe)**
+  **[Download `SoundCastStudio.exe` (Latest v1.2.0)](https://github.com/Aspirant9248/soundcast-pc-audio-to-phones/releases/latest/download/SoundCastStudio.exe)**
 - **All Versions & Release Notes:**  
   **[Browse All Releases →](https://github.com/Aspirant9248/soundcast-pc-audio-to-phones/releases)**
+
+### Open in Browser & Mac / Linux Users
+- Once SoundCast is running locally, click directly:
+  - **Host Console in Browser:** `http://localhost:8765/host`
+  - **Phone / Mac / iPad Receiver:** Open the LAN URL shown inside the app (e.g., `http://<PC-IP>:8765/`) — zero install needed!
+- **Mac & Linux Hosting:** Download [`SoundCast-Studio-v1.2.0-source.zip`](https://github.com/Aspirant9248/soundcast-pc-audio-to-phones/releases/latest), then run:
+  ```bash
+  pip install aiohttp numpy sounddevice
+  python pc-server/main.py
+  ```
+  *(On macOS, install free **BlackHole 2ch** to capture system output audio directly.)*
 
 > **Quick Start:** Double-click `SoundCastStudio.exe` → allow Windows Firewall on **Private Networks** → pin to your Taskbar → scan the QR code with any phone camera on the same Wi-Fi → tap **LISTEN**!
 
